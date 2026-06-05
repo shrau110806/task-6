@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Todo App</title>
+<link rel="stylesheet" href="todo.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<img src="https://cdn-icons-png.flaticon.com/512/4472/4472515.png" alt="Todo">
+
+<h1>Smart Todo Manager</h1>
+
+<p>Organize your daily tasks efficiently</p>
+
+</div>
+
+<div class="input-section">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter your task">
+
+<button onclick="addTask()">
+Add Task
+</button>
+
+</div>
+
+<input
+type="text"
+id="search"
+placeholder="Search Tasks..."
+onkeyup="searchTasks()">
+
+<div class="lists">
+
+<div class="box">
+
+<h2>Pending Tasks</h2>
+
+<ul id="pendingList"></ul>
+
+</div>
+
+<div class="box">
+
+<h2>Completed Tasks</h2>
+
+<ul id="completedList"></ul>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="todo.js"></script>
+
+</body>
+</html>
